@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sakshi's personal portfolio, resume and bio-data website.">
+  <title>Sakshi | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script><script defer src="js/app.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+  <a class="brand" href="index.html"><span class="brand-mark">S</span><span>Sakshi<span class="brand-dot">.</span></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+  <nav id="mainNav"><a class="active" href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+  <div class="nav-tools"><button class="btn btn-outline btn-small" data-customize>Customize</button><button class="theme-btn" id="themeToggle" aria-label="Toggle theme">☾</button></div>
+</div></header>
+<main>
+<section class="hero container">
+  <div class="hero-copy"><span class="eyebrow"><i></i> PERSONAL PORTFOLIO</span>
+    <h1>Thoughtful ideas.<br><span class="gradient-text">Meaningful work.</span></h1>
+    <p class="hero-intro" data-bind="tagline"></p>
+    <div class="hero-actions"><a class="btn btn-primary" href="resume.html">Explore my resume ↗</a><a class="btn btn-outline" href="contact.html">Get in touch</a></div>
+    <div class="stat-row" id="heroStats"></div>
+  </div>
+  <aside class="profile-card"><div class="profile-orbit"><div class="profile-avatar">S</div></div><span class="availability"><i></i><span data-bind="availability"></span></span>
+    <h2 data-bind="fullName"></h2><p data-bind="role"></p><div class="profile-divider"></div>
+    <div class="profile-detail"><span>⌖</span><span data-bind="location"></span></div>
+    <div class="profile-detail"><span>✉</span><span data-bind="email"></span></div>
+    <div class="profile-detail"><span>✧</span><span data-bind="degree"></span></div>
+  </aside>
+</section>
+<section class="container section"><div class="section-heading"><div><span class="eyebrow">A LITTLE ABOUT ME</span><h2>Curiosity is my <span class="gradient-text">starting point.</span></h2></div><p data-bind="summary"></p></div>
+  <div class="feature-grid"><a class="feature-card" href="resume.html"><span class="feature-icon">↗</span><h3>My Resume</h3><p>Education, skills and experience in one place.</p><b>View resume →</b></a>
+  <a class="feature-card" href="biodata.html"><span class="feature-icon">▤</span><h3>My Bio-data</h3><p>A structured overview of personal and academic details.</p><b>View bio-data →</b></a>
+  <a class="feature-card" href="projects.html"><span class="feature-icon">✳</span><h3>Selected Work</h3><p>A collection of projects, ideas and experiments.</p><b>Explore projects →</b></a></div>
+</section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><span>© <span id="year"></span> Sakshi. Made with care.</span><span>Personal portfolio · Web Technology Lab</span></div></footer>
+<div class="modal-backdrop" id="customizeModal" hidden><section class="modal-card"><button class="modal-close" data-close aria-label="Close">×</button><span class="eyebrow">YOUR PROFILE</span><h2>Personalize this page</h2><label>Your display name<input id="customName" placeholder="Sakshi"></label><label>Your role<input id="customRole" placeholder="Student / Developer"></label><div class="modal-actions"><button class="btn btn-outline" data-close>Cancel</button><button class="btn btn-primary" id="saveProfile">Save changes</button></div><p class="small-note">Changes are saved in this browser using LocalStorage.</p></section></div>
+</body></html>
